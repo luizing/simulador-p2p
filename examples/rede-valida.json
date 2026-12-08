@@ -1,0 +1,16 @@
+{
+  "NUM_NODES": 4,
+  "MIN_NEIGHBORS": 1,
+  "MAX_NEIGHBORS": 2,
+  "RESOURCES": {
+    "N1": ["R1", "R2"],
+    "N2": ["R3"],
+    "N3": ["R4"],
+    "N4": ["R5"]
+  },
+  "EDGES": [
+    ["N1", "N2"],
+    ["N2", "N3"],
+    ["N3", "N4"]
+  ]
+}
